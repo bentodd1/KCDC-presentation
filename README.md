@@ -1,5 +1,7 @@
 # Laravel Codebase Chat Interface
 
+Presentation link https://docs.google.com/presentation/d/1n8EwTGo-jDIYSmbz69wTOqRA6XKjaOs1hRQVYLew7ng/edit?usp=sharing
+
 A sophisticated chat interface for talking to your Laravel codebase using ChromaDB vector database, LangChain, and OpenAI API. Ask questions about your code in natural language and get intelligent, context-aware responses.
 
 ## 🚀 Features
